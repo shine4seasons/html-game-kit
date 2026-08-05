@@ -33,9 +33,9 @@ export const PLAYER_CONFIG = Object.freeze({
 
     walkSpeed: 4,
 
-    sprintSpeed: 7,
+    sprintSpeed: 10,
 
-    jumpForce: 25,
+    jumpForce: 15,
 
     gravity: 30,
 

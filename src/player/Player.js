@@ -267,9 +267,11 @@ export class Player {
 
         const offset = this.model.position.y - bounds.min.y;
 
-        if (Number.isFinite(offset) && offset >= 0) {
+        if (Number.isFinite(offset)) {
 
-            this.groundOffset = Math.max(offset, 0.01);
+            // A model pivot can be above or below its feet.
+            // Negative offsets are valid and must not fall back to 0.5.
+            this.groundOffset = offset;
 
         }
 
